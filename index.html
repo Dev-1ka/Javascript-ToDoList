@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery WebPage</title>
+    <link rel="stylesheet" href="styles.css"></link>
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+     <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css" />
+</head>
+<body>
+
+<h2>Restaurant Accordion </h2>
+
+<div id="accordion">
+  <h3>Starters</h3>
+  <div>
+    <ul>
+      <li>Soup</li>
+      <li>Salad</li>
+      <li>Spring Rolls</li>
+    </ul>
+  </div>
+
+  <h3>Main Course</h3>
+  <div>
+    <ul>
+      <li>Pizza</li>
+      <li>Burger</li>
+      <li>Pasta</li>
+    </ul>
+  </div>
+
+  <h3>Desserts</h3>
+  <div>
+    <ul>
+      <li>Ice Cream</li>
+      <li>Cake</li>
+      <li>Brownie</li>
+    </ul>
+  </div>
+</div>
+
+<hr />
+
+<h2>Feedback Form </h2>
+
+<form id="feedbackForm">
+  Name: <input type="text" id="fbName" required /> <br /><br />
+
+  Gender:
+  <input type="radio" name="gender" value="Male" required /> Male
+  <input type="radio" name="gender" value="Female" /> Female
+  <br /><br />
+
+  Date: <input type="text" id="fbDate" required /> <br /><br />
+
+  Feedback Message:<br />
+  <textarea id="fbMsg" required></textarea>
+  <br /><br />
+
+  <button type="submit">Submit</button>
+</form>
+
+<br />
+<a href="#" id="showFeedbacks">Show All Feedbacks</a>
+
+<pre id="feedbackOutput"></pre>
+
+    <script src="script.js"></script>
+</body>
+</html>
